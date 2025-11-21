@@ -1,0 +1,22 @@
+[gd_scene load_steps=4 format=3 uid="uid://bubol7imuntl5"]
+
+[ext_resource type="Texture2D" uid="uid://bkj4jk8nibxvc" path="res://Sprite/prision/piedra.png" id="1_fltro"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_4h2fh"]
+friction = 5.0
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0kca3"]
+size = Vector2(64, 64)
+
+[node name="piedra" type="RigidBody2D"]
+mass = 1.8
+physics_material_override = SubResource("PhysicsMaterial_4h2fh")
+gravity_scale = 2.5
+linear_damp = 3.0
+angular_damp = 5.0
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_fltro")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_0kca3")

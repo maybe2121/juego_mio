@@ -1,0 +1,19 @@
+[gd_scene load_steps=3 format=3 uid="uid://kgb06tcgwbty"]
+
+[ext_resource type="Script" uid="uid://b2r612ed2f7w6" path="res://Script/zona_muerte.gd" id="1_vu3ft"]
+[ext_resource type="AudioStream" uid="uid://dbpoymjm2nslk" path="res://Sprite/sonidos/golpe.wav" id="2_vedfd"]
+
+[node name="zona_muerte" type="Area2D"]
+script = ExtResource("1_vu3ft")
+
+[node name="tiempo" type="Timer" parent="."]
+wait_time = 0.3
+one_shot = true
+
+[node name="sonido_daño" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("2_vedfd")
+volume_db = 10.0
+bus = &"efectos"
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="timeout" from="tiempo" to="." method="_on_tiempo_timeout"]

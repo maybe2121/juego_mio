@@ -1,0 +1,40 @@
+[gd_scene load_steps=6 format=3 uid="uid://cam4aifeih5yl"]
+
+[ext_resource type="Texture2D" uid="uid://cnkw5yrfbow6s" path="res://Sprite/prision/luz.png" id="1_mbiu3"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pflfi"]
+atlas = ExtResource("1_mbiu3")
+region = Rect2(0, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gvadc"]
+atlas = ExtResource("1_mbiu3")
+region = Rect2(128, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pvsv2"]
+atlas = ExtResource("1_mbiu3")
+region = Rect2(256, 0, 128, 128)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_kyb75"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pflfi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gvadc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pvsv2")
+}],
+"loop": true,
+"name": &"default",
+"speed": 6.0
+}]
+
+[node name="aminacion_luz" type="Node2D"]
+
+[node name="luz" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_kyb75")
+autoplay = "default"
+frame_progress = 0.27570155
+flip_h = true

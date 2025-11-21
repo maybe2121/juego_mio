@@ -1,0 +1,15 @@
+[gd_scene load_steps=3 format=3 uid="uid://bkuiew6yedjxh"]
+
+[ext_resource type="Script" uid="uid://drhvwydk4bf6d" path="res://Script/portal_cambio.gd" id="1_xsc6f"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3dvpu"]
+size = Vector2(35, 62)
+
+[node name="portal_cambio" type="Area2D"]
+script = ExtResource("1_xsc6f")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_3dvpu")
+debug_color = Color(0.80064374, 0.29354835, 0.7590165, 0.41960785)
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

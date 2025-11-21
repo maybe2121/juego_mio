@@ -1,0 +1,39 @@
+[gd_scene load_steps=6 format=3 uid="uid://c0202mnqhmm36"]
+
+[ext_resource type="Texture2D" uid="uid://d34fx33cdyfpv" path="res://Sprite/prision/fuego.png" id="1_a08sp"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_t2fbo"]
+atlas = ExtResource("1_a08sp")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5ej4c"]
+atlas = ExtResource("1_a08sp")
+region = Rect2(64, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5vg1a"]
+atlas = ExtResource("1_a08sp")
+region = Rect2(128, 0, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_4rnty"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_t2fbo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5ej4c")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5vg1a")
+}],
+"loop": true,
+"name": &"default",
+"speed": 6.0
+}]
+
+[node name="animacion_fuego" type="Node2D"]
+
+[node name="fuego" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_4rnty")
+autoplay = "default"
+frame_progress = 0.65780044
